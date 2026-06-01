@@ -69,3 +69,7 @@ bash build.sh
 ## License
 
 GPL v3 — see [LICENSE](LICENSE)
+
+---
+
+[![Powered by BGG](https://cf.geekdo-static.com/images/powered-by-bgg-color.svg)](https://boardgamegeek.com)
