@@ -1,0 +1,6 @@
+*.zip
+*_cookie.txt
+*.webp
+__pycache__/
+*.pyc
+.venv/
